@@ -1,102 +1,254 @@
-# Hi there, I'm Anand !
+<div align="center">
 
-- I’m interested in coding and technology.
-- I’m currently learning AI/ML and exploring the world of programming.
-- I’m looking to collaborate on projects related to microservices, Data Science, and Machine Learning.
-- How to reach me: Feel free to drop me an email at anandryadav@aol.com.
+# Hi 👋 I'm Anand Yadav
 
-## About Me
+### Principal Software Engineer • Engineering Manager • AI Engineer
 
-Hey there, fellow coding adventurer! I'm a spirited technophile with a dynamic journey spanning over 9 years in the captivating realm of technology. From my humble beginnings in the enchanting world of Java, PHP, and JavaScript, I've evolved into a Python aficionado, steering my way into the captivating domains of Data Science and Machine Learning.
+Building scalable cloud-native platforms, AI-powered applications, and developer tools.
 
-My coding escapades have been an exhilarating ride, weaving through the intricate threads of various programming languages. Java, with its robust elegance, provided the foundation upon which I constructed my tech odyssey. The versatility of PHP enabled me to craft dynamic web experiences, breathing life into my creations through interactive interfaces and seamless functionality. As I delved into the realm of JavaScript, I harnessed its power to make my projects dance with captivating interactivity and responsiveness.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&random=false&width=600&lines=Principal+Software+Engineer;Engineering+Manager;Agentic+AI+Developer;Open+Source+Contributor;Cloud+Native+Architect;Python+%7C+Java+%7C+AWS" />
 
-However, it was Python that truly ignited the flames of my passion. The elegance of its syntax and its remarkable versatility captured my heart, leading me down the path of Data Science and Machine Learning. I've embarked on quests to unravel the hidden patterns within data, transforming raw information into valuable insights that drive decision-making. Machine Learning, with its ingenious algorithms and predictive prowess, has become my compass in the sea of possibilities.
+<p>
 
-My journey has been adorned with numerous riveting challenges that I've conquered with unwavering determination. My code is a symphony of problem-solving and innovation, each line a testament to my relentless pursuit of excellence. From deciphering intricate algorithms to crafting harmonious software architectures, I've etched my mark on the digital canvas.
+<a href="https://github.com/anandryadav">
+<img src="https://img.shields.io/github/followers/anandryadav?label=Followers&style=for-the-badge"/>
+</a>
 
-You'll often find me immersed in the realms of open-source, passionately contributing to the global tech community. My commitment to collaboration has led me to embrace Git and GitHub as my trusty companions, sharing my creations and knowledge with the world. You can catch a glimpse of my coding chronicles and artistic expressions at [GitHub](https://github.com/anandryadav).
+<a href="https://www.linkedin.com/in/anandryadav">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
 
-While I'm not in the throes of coding, you might spot me capturing life's vibrant moments through the lens of my camera. You can catch a glimpse of my visual narratives on Instagram [@InstagramHandle](https://www.instagram.com/anandryadav/).
+<a href="mailto:anandryadav@aol.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
 
-Join me in my journey as we navigate the ever-evolving landscapes of technology, unraveling mysteries, and sculpting innovation. Let's code, create, and conquer together!
-## Projects
+<a href="https://medium.com/@aanandryadav">
+<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium"/>
+</a>
 
-- Currently, I'm working on a personal project that involves creating a recommendation system using Machine Learning algorithms.
-- Check out my GitHub repositories to see my other coding adventures.
+</p>
 
-## Writing
+</div>
 
-- I also enjoy sharing my insights and experiences on my [Medium blog](https://medium.com/@aanandryadav).
+---
 
-## Get in Touch
+# 👨‍💻 About Me
 
-- Email: anandryadav@aol.com
-- LinkedIn: [Anand Yadav](https://www.linkedin.com/in/anandryadav)
-- Twitter: [@anandryadav](https://twitter.com/anandryadav)
+I'm a **Principal Software Engineer** with **13+ years** of experience designing and building distributed systems, cloud-native platforms, AI-powered products, and developer infrastructure.
 
-Feel free to reach out to me if you have any interesting project ideas or if you just want to have a coding chat!
+I enjoy solving large-scale engineering problems and mentoring engineering teams while building products used by thousands of users.
 
-Let's connect and code together! 😄
+### 🚀 Current Focus
 
-## Languages & Runtimes
-![Java](https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png)
-![Python](https://img.icons8.com/color/48/000000/python.png)
-![PHP](https://img.icons8.com/color/48/000000/php.png)
-![C#](https://img.icons8.com/color/48/000000/c-sharp-logo.png)
-![C++](https://img.icons8.com/color/48/000000/c-plus-plus-logo.png)
-![Node.js](https://img.icons8.com/color/48/000000/nodejs.png)
-![JavaScript](https://img.icons8.com/color/48/000000/javascript.png)
+- 🤖 Agentic AI
+- 🧠 LLM Applications
+- 🔍 RAG Systems
+- ⚡ AI Infrastructure
+- ☁️ AWS Cloud Architecture
+- 🏗 Platform Engineering
+- 📦 Microservices
+- 🚀 Kubernetes
 
-## Backend & Frameworks
-![Spring](https://img.icons8.com/color/48/000000/spring-logo.png)
-![Node.js](https://img.icons8.com/color/48/000000/nodejs.png)
-![Django](https://img.icons8.com/color/48/000000/django.png)
-![Express](https://img.icons8.com/ios-filled/50/000000/express-js.png)
+---
 
-## Frontend Frameworks
-![HTML/CSS](https://img.icons8.com/color/48/000000/html-5.png)
-![React](https://img.icons8.com/color/48/000000/react-native.png)
-![Angular](https://img.icons8.com/color/48/000000/angularjs.png)
-![Vue.js](https://img.icons8.com/color/48/000000/vue-js.png)
+# 🛠 Tech Stack
 
-## Cloud & DevOps
-![AWS](https://img.icons8.com/color/48/000000/amazon-web-services.png)
-![Azure](https://img.icons8.com/color/48/000000/azure-1.png)
-![Google Cloud](https://img.icons8.com/color/48/000000/google-cloud-platform.png)
-![Docker](https://img.icons8.com/color/48/000000/docker.png)
-![Kubernetes](https://img.icons8.com/color/48/000000/kubernetes.png)
-![Jenkins](https://img.icons8.com/color/48/000000/jenkins.png)
+## Languages
 
-## Databases
-![MySQL](https://img.icons8.com/ios-filled/50/000000/mysql-logo.png)
-![SQL](https://img.icons8.com/color/48/000000/sql.png)
-![PostgreSQL](https://img.icons8.com/color/48/000000/postgreesql.png)
-![MongoDB](https://img.icons8.com/color/48/000000/mongodb.png)
-![Redis](https://img.icons8.com/color/48/000000/redis.png)
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,typescript,javascript,nodejs,php" />
+</p>
 
-## CI/CD & Tools
-![Git](https://img.icons8.com/color/48/000000/git.png)
-![GitHub](https://img.icons8.com/material-outlined/48/000000/github.png)
-![GitLab](https://img.icons8.com/color/48/000000/gitlab.png)
-![Bitbucket](https://img.icons8.com/color/48/000000/bitbucket.png)
+## Backend
 
-## Other Tools
-![Postman](https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/000000/external-postman-is-the-only-complete-api-development-environment-logo-shadow-tal-revivo.png)
-![Linux](https://img.icons8.com/color/48/000000/linux.png)
-![Apache Airflow](https://img.icons8.com/color/48/apache-airflow.png)
-![Swagger](https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-swagger-a-tool-used-for-documenting-apis-logo-color-tal-revivo.png)
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django,spring,nodejs,express" />
+</p>
 
+## Frontend
 
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,html,css" />
+</p>
 
+## AI / ML
 
-## GitHub Stats
+<p>
 
-[![Anand's GitHub stats](https://github-readme-stats.vercel.app/api?username=anandryadav&show_icons=true&theme=dark)](https://github.com/anandryadav)
+OpenAI • Gemini • LangChain • LangGraph • MCP • RAG • Vector Databases • HuggingFace • Prompt Engineering
 
+</p>
 
+## Cloud
 
-<!---
-anandryadav/anandryadav is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,jenkins,githubactions" />
+</p>
+
+## Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch" />
+</p>
+
+---
+
+# 🚀 What I Build
+
+✅ Distributed Systems
+
+✅ Cloud Native Applications
+
+✅ AI Agents
+
+✅ Agentic AI
+
+✅ RAG Platforms
+
+✅ Backend APIs
+
+✅ Developer Platforms
+
+✅ Event Driven Architecture
+
+✅ Kubernetes Platforms
+
+✅ High Performance APIs
+
+---
+
+# 🌟 Featured Projects
+
+### 🚀 FluxLimit
+
+Python Rate Limiting Library
+
+- Redis Lua Scripts
+- FastAPI Middleware
+- Sliding Window
+- Token Bucket
+- Async Support
+
+---
+
+### 🤖 AI Agent Platform
+
+- LangGraph
+- MCP
+- OpenAI
+- Gemini
+- Multi-Agent Workflows
+- Tool Calling
+
+---
+
+### ☁️ Cloud Native Platform
+
+- Kubernetes
+- Docker
+- AWS
+- Terraform
+- CI/CD
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=anandryadav&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anandryadav&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=anandryadav&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anandryadav&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=anandryadav&theme=algolia&column=4"/>
+
+</p>
+
+---
+
+# ✍️ Latest Interests
+
+- Agentic AI
+- Multi-Agent Systems
+- Model Context Protocol (MCP)
+- Distributed Systems
+- Event Driven Architecture
+- Kubernetes
+- AWS
+- LLM Evaluation
+- AI Infrastructure
+
+---
+
+# 🌍 Open Source
+
+I enjoy building open-source developer tools focused on:
+
+- Python Libraries
+- AI Frameworks
+- Backend Infrastructure
+- FastAPI
+- Cloud Native
+- Developer Productivity
+
+---
+
+# 📫 Let's Connect
+
+<p align="center">
+
+<a href="mailto:anandryadav@aol.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://www.linkedin.com/in/anandryadav">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/anandryadav">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://medium.com/@aanandryadav">
+<img src="https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### ⚡ "Building scalable software today while shaping intelligent systems for tomorrow."
+
+<img src="https://komarev.com/ghpvc/?username=anandryadav&label=Profile%20Views&color=0e75b6&style=flat"/>
+
+</div>
