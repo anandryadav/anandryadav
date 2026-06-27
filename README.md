@@ -73,10 +73,14 @@ I enjoy solving large-scale engineering problems and mentoring engineering teams
 
 ## AI / ML
 
-<p>
-
-OpenAI • Gemini • LangChain • LangGraph • MCP • RAG • Vector Databases • HuggingFace • Prompt Engineering
-
+<p align="left">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangGraph-1A1A1A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 
 ## Cloud
