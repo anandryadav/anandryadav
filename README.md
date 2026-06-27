@@ -34,7 +34,7 @@ Building scalable cloud-native platforms, AI-powered applications, and developer
 
 # 👨‍💻 About Me
 
-I'm a **Principal Software Engineer** with **13+ years** of experience designing and building distributed systems, cloud-native platforms, AI-powered products, and developer infrastructure.
+I'm a **Principal Software Engineer** with **14+ years** of experience designing and building distributed systems, cloud-native platforms, AI-powered products, and developer infrastructure.
 
 I enjoy solving large-scale engineering problems and mentoring engineering teams while building products used by thousands of users.
 
